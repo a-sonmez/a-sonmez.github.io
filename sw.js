@@ -2,9 +2,9 @@
 
 /* Service Worker Template */
 /* This file is processed by bump-sw.js to generate a versioned sw.js. */
-/* The medilog_2026-10-02_08-40-44 placeholder is replaced with a timestamp. */
+/* The medilog_2026-11-29_21-39-43 placeholder is replaced with a timestamp. */
 
-const CACHE_NAME = 'medilog_2026-10-02_08-40-44';
+const CACHE_NAME = 'medilog_2026-11-29_21-39-43';
 
 /* ========================================================================== */
 /* AŞAMA 1: KRİTİK DOSYALAR (Uygulamanın açılması için zorunlu olanlar)       */
