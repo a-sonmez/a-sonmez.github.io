@@ -240,5 +240,8 @@
   {"at":"2026-12-02 07:20","model":"Weight","user_id":1,"weight":79.2},
   {"at":"2026-12-03 07:00","model":"Weight","user_id":1,"weight":79.0},
   {"at":"2026-12-04 07:00","model":"Weight","user_id":1,"weight":79.4},
-  {"at":"2026-12-05 06:00","model":"Weight","user_id":1,"weight":79.4}
+  {"at":"2026-12-05 06:00","model":"Weight","user_id":1,"weight":79.4},
+  {"at":"2026-12-07 06:20","model":"Weight","user_id":1,"weight":79.9},
+  {"at":"2026-12-13 07:25","model":"Weight","user_id":1,"weight":80.9},
+  {"at":"2026-12-14 05:34","model":"Weight","user_id":1,"weight":80.2}
 ]
