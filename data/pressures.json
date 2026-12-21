@@ -664,5 +664,13 @@
   {"at":"2026-12-13 10:45","model":"Pressure","user_id":1,"sys":109,"dia":75},
   {"at":"2026-12-13 21:00","model":"Pressure","user_id":1,"sys":117,"dia":81},
   {"at":"2026-12-14 09:24","model":"Pressure","user_id":1,"sys":125,"dia":78},
-  {"at":"2026-12-14 21:40","model":"Pressure","user_id":1,"sys":111,"dia":81}
+  {"at":"2026-12-14 21:40","model":"Pressure","user_id":1,"sys":111,"dia":81},
+  {"at":"2026-12-15 09:05","model":"Pressure","user_id":1,"sys":114,"dia":75},
+  {"at":"2026-12-16 10:05","model":"Pressure","user_id":1,"sys":115,"dia":77},
+  {"at":"2026-12-17 08:40","model":"Pressure","user_id":1,"sys":119,"dia":79},
+  {"at":"2026-12-18 09:00","model":"Pressure","user_id":1,"sys":108,"dia":77},
+  {"at":"2026-12-19 11:00","model":"Pressure","user_id":1,"sys":113,"dia":81},
+  {"at":"2026-12-19 14:24","model":"Pressure","user_id":1,"sys":114,"dia":75},
+  {"at":"2026-12-20 08:56","model":"Pressure","user_id":1,"sys":107,"dia":74},
+  {"at":"2026-12-20 22:16","model":"Pressure","user_id":1,"sys":101,"dia":68}
 ]
